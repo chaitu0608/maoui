@@ -6,12 +6,19 @@
     "dev": "npm run assets && vite",
     "assets": "node scripts/assets.mjs",
     "validate": "npm run assets && tsx scripts/validate-manifest.ts",
-    "build": "npm run assets && tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "build": "npm run assets && npm run pwa:icons && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "pwa:icons": "node scripts/pwa-icons.mjs",
+    "test": "tsx --test src/maker/export.test.ts"
   },
   "dependencies": {
     "react": "18.3.1",
-    "react-dom": "18.3.1"
+    "react-dom": "18.3.1",
+    "@imgly/background-removal": "1.7.0",
+    "onnxruntime-web": "1.21.0-dev.20250206-d981b153d3",
+    "jszip": "^3.10.1",
+    "@fontsource/archivo-black": "^5.2.0",
+    "@fontsource/kalam": "^5.2.0"
   },
   "devDependencies": {
     "vite": "^6.0.0",
@@ -24,6 +31,12 @@
     "autoprefixer": "^10.4.0",
     "tsx": "^4.19.0",
     "sharp": "^0.33.5",
-    "fflate": "^0.8.2"
+    "fflate": "^0.8.2",
+    "vite-plugin-pwa": "^0.21.1",
+    "workbox-precaching": "^7.3.0",
+    "workbox-routing": "^7.3.0",
+    "workbox-strategies": "^7.3.0",
+    "workbox-expiration": "^7.3.0",
+    "workbox-cacheable-response": "^7.3.0"
   }
 }
