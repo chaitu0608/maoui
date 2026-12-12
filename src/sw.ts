@@ -9,6 +9,9 @@ const base=new URL(self.registration.scope).pathname;
 const same=(url:URL)=>url.origin===self.location.origin;
 precacheAndRoute(self.__WB_MANIFEST);
 cleanupOutdatedCaches();
+// Warm the first manifest even if the initial page fetch preceded worker control.
+self.addEventListener('install',event=>{event.waitUntil((async()=>{try{const url=new URL(base+'stickers/manifest.json',self.location.origin).href;const response=await fetch(url);if(response.ok)await (await caches.open('maoui-manifest-v1')).put(url,response);}catch{/* Existing cached shell remains usable. */}})())});
+self.addEventListener('activate',event=>{event.waitUntil(self.clients.claim())});
 registerRoute(({url})=>same(url)&&url.pathname===base+'stickers/manifest.json',new StaleWhileRevalidate({cacheName:'maoui-manifest-v1',plugins:[new CacheableResponsePlugin({statuses:[200]})]}));
 registerRoute(({url})=>same(url)&&url.pathname.startsWith(base+'stickers/')&&/\.(webp|png|gif|jpe?g|svg)$/i.test(url.pathname),new CacheFirst({cacheName:'maoui-stickers-v1',plugins:[new CacheableResponsePlugin({statuses:[200]}),new ExpirationPlugin({maxEntries:300,maxAgeSeconds:30*86400,purgeOnQuotaError:true})]}));
 registerRoute(({url})=>same(url)&&url.pathname.startsWith(base+'stickers/')&&/\.(zip|wastickers)$/i.test(url.pathname),new CacheFirst({cacheName:'maoui-downloads-v1',plugins:[new CacheableResponsePlugin({statuses:[200]}),new ExpirationPlugin({maxEntries:40,maxAgeSeconds:30*86400,purgeOnQuotaError:true})]}));
