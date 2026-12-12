@@ -1,0 +1,226 @@
+{
+  "packs": [
+    {
+      "name": "Corporate Meow",
+      "slug": "corporate-meow",
+      "description": "For meetings that could have been emails.",
+      "trayIcon": "stickers/generated/corporate-meow/tray.png",
+      "downloads": {
+        "wastickers": "stickers/generated/corporate-meow/pack.wastickers",
+        "zip": "stickers/generated/corporate-meow/pack.zip"
+      },
+      "stickers": [
+        {
+          "file": "stickers/generated/corporate-meow/0.webp",
+          "png": "stickers/generated/corporate-meow/0.png",
+          "caption": "Circle back karte hain",
+          "style": "realistic",
+          "emojis": [
+            "😼"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/corporate-meow/1.webp",
+          "png": "stickers/generated/corporate-meow/1.png",
+          "caption": "As per my last meow",
+          "style": "realistic",
+          "emojis": [
+            "😹"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/corporate-meow/2.webp",
+          "png": "stickers/generated/corporate-meow/2.png",
+          "caption": "Monday again?",
+          "style": "realistic",
+          "emojis": [
+            "🙀"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/corporate-meow/3.webp",
+          "png": "stickers/generated/corporate-meow/3.png",
+          "caption": "Noted with thanks",
+          "style": "realistic",
+          "emojis": [
+            "😻"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/corporate-meow/4.webp",
+          "png": "stickers/generated/corporate-meow/4.png",
+          "caption": "On mute since birth",
+          "style": "realistic",
+          "emojis": [
+            "😴"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/corporate-meow/5.webp",
+          "png": "stickers/generated/corporate-meow/5.png",
+          "caption": "Chai break please",
+          "style": "realistic",
+          "emojis": [
+            "🐱"
+          ],
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "name": "Startup Meow",
+      "slug": "startup-meow",
+      "description": "For founders running on chai and runway.",
+      "trayIcon": "stickers/generated/startup-meow/tray.png",
+      "downloads": {
+        "wastickers": "stickers/generated/startup-meow/pack.wastickers",
+        "zip": "stickers/generated/startup-meow/pack.zip"
+      },
+      "stickers": [
+        {
+          "file": "stickers/generated/startup-meow/0.webp",
+          "png": "stickers/generated/startup-meow/0.png",
+          "caption": "Pivot kar bhai",
+          "style": "3d",
+          "emojis": [
+            "😼"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/startup-meow/1.webp",
+          "png": "stickers/generated/startup-meow/1.png",
+          "caption": "Pre-revenue meow",
+          "style": "3d",
+          "emojis": [
+            "😹"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/startup-meow/2.webp",
+          "png": "stickers/generated/startup-meow/2.png",
+          "caption": "Ship it yaar",
+          "style": "3d",
+          "emojis": [
+            "🙀"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/startup-meow/3.webp",
+          "png": "stickers/generated/startup-meow/3.png",
+          "caption": "Investor ne ghost kiya",
+          "style": "3d",
+          "emojis": [
+            "😻"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/startup-meow/4.webp",
+          "png": "stickers/generated/startup-meow/4.png",
+          "caption": "Funding when?",
+          "style": "3d",
+          "emojis": [
+            "😴"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/startup-meow/5.webp",
+          "png": "stickers/generated/startup-meow/5.png",
+          "caption": "Built different",
+          "style": "3d",
+          "emojis": [
+            "🐱"
+          ],
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "name": "Meow Moves",
+      "slug": "meow-moves",
+      "description": "Tiny animated reactions.",
+      "trayIcon": "stickers/generated/meow-moves/tray.png",
+      "downloads": {
+        "wastickers": "stickers/generated/meow-moves/pack.wastickers",
+        "zip": "stickers/generated/meow-moves/pack.zip"
+      },
+      "stickers": [
+        {
+          "file": "stickers/generated/meow-moves/0.webp",
+          "png": "stickers/generated/meow-moves/0.png",
+          "gif": "stickers/generated/meow-moves/0.gif",
+          "caption": "Vibe check",
+          "style": "animated",
+          "emojis": [
+            "😼"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/meow-moves/1.webp",
+          "png": "stickers/generated/meow-moves/1.png",
+          "gif": "stickers/generated/meow-moves/1.gif",
+          "caption": "Bas karo",
+          "style": "animated",
+          "emojis": [
+            "😹"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/meow-moves/2.webp",
+          "png": "stickers/generated/meow-moves/2.png",
+          "gif": "stickers/generated/meow-moves/2.gif",
+          "caption": "Happy dance",
+          "style": "animated",
+          "emojis": [
+            "🙀"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/meow-moves/3.webp",
+          "png": "stickers/generated/meow-moves/3.png",
+          "gif": "stickers/generated/meow-moves/3.gif",
+          "caption": "Deadline panic",
+          "style": "animated",
+          "emojis": [
+            "😻"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/meow-moves/4.webp",
+          "png": "stickers/generated/meow-moves/4.png",
+          "gif": "stickers/generated/meow-moves/4.gif",
+          "caption": "No thoughts",
+          "style": "animated",
+          "emojis": [
+            "😴"
+          ],
+          "placeholder": true
+        },
+        {
+          "file": "stickers/generated/meow-moves/5.webp",
+          "png": "stickers/generated/meow-moves/5.png",
+          "gif": "stickers/generated/meow-moves/5.gif",
+          "caption": "Chalo bye",
+          "style": "animated",
+          "emojis": [
+            "🐱"
+          ],
+          "placeholder": true
+        }
+      ]
+    }
+  ]
+}
