@@ -1,0 +1,3 @@
+import sharp from 'sharp';import fs from 'node:fs/promises';
+const {packs}=JSON.parse(await fs.readFile('public/stickers/manifest.json','utf8'));const source='public/'+packs[0].trayIcon;await fs.mkdir('public/icons',{recursive:true});
+for(const [name,size,inner] of [['icon-192.png',192,168],['icon-512.png',512,448],['maskable-512.png',512,330]]){const image=await sharp(source).resize(inner,inner,{fit:'contain',background:'#00000000'}).png().toBuffer();await sharp({create:{width:size,height:size,channels:4,background:'#FFF4E0'}}).composite([{input:image,gravity:'centre'}]).png().toFile('public/icons/'+name);}
